@@ -60,4 +60,10 @@ level = Level(
 ---
 - [ ] Draw the maze graphically 
 	- use the `build_maze_view(maze, top_margin)` that initial coordinates to be synced with the windows pixels each level cause each level you change the maze.
-	
+
+--- 
+What i did :
+- i added a level initializer you need to conferm if you need it or its already have its equivalent in youness code 
+- i showed the maze alone with drawing i need to understand it and merge its logic with sessions logic 
+- so you decided to put all the game info into one place and use just one game loop you should understand how you render and the keyboard event handeling please 
+- 

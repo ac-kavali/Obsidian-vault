@@ -44,7 +44,7 @@
               "type": "markdown",
               "state": {
                 "file": "Pac-Man/Well known steps.md",
-                "mode": "source",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
@@ -245,8 +245,13 @@
       "float-search:Search obsidian in modal view": false
     }
   },
-  "active": "1c42df63565c9d3b",
+  "active": "364eed01b939fc76",
   "lastOpenFiles": [
+    "DHCP-CCNA.md",
+    "Pac-Man/Well known steps.md",
+    "Pac-Man/Graphic knowlege.md",
+    "Project/Dining Philosophoers.md",
+    "Excalidraw/prim.md",
     "Python/uv env_mgm.md",
     "Python/File handling.md",
     "Python/Discover python.md",
@@ -256,11 +261,8 @@
     "Python/Variables and datatypes.md",
     "Python/Comprhensive.md",
     "Python/Argparse.md",
-    "DHCP-CCNA.md",
     "DNS-CCNA.md",
     "Media/dora-cast.png",
-    "Pac-Man/Well known steps.md",
-    "Pac-Man/Graphic knowlege.md",
     "Pac-Man/studying The game.md",
     "Networking/CCNA_preparations/OSPF troubleshoot.md",
     "Networking/CCNA_preparations/OSPF Adjacencies.md",
@@ -273,8 +275,6 @@
     "Pasted image 20261116113259.png",
     "Books Stations.md",
     "Project/MaZe.md",
-    "Project/Printf.md",
-    "Project/Libft.md",
     "Excalidraw/Bitwize.excalidraw",
     "Media/Pasted image 20261115112915.png",
     "Pasted image 20261115112320.png",

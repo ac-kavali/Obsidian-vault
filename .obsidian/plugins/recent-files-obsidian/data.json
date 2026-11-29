@@ -5,6 +5,22 @@
       "path": "Pac-Man/Well known steps.md"
     },
     {
+      "basename": "DHCP-CCNA",
+      "path": "DHCP-CCNA.md"
+    },
+    {
+      "basename": "Graphic knowlege",
+      "path": "Pac-Man/Graphic knowlege.md"
+    },
+    {
+      "basename": "Dining Philosophoers",
+      "path": "Project/Dining Philosophoers.md"
+    },
+    {
+      "basename": "prim",
+      "path": "Excalidraw/prim.md"
+    },
+    {
       "basename": "uv env_mgm",
       "path": "Python/uv env_mgm.md"
     },
@@ -41,16 +57,8 @@
       "path": "Python/Argparse.md"
     },
     {
-      "basename": "DHCP-CCNA",
-      "path": "DHCP-CCNA.md"
-    },
-    {
       "basename": "DNS-CCNA",
       "path": "DNS-CCNA.md"
-    },
-    {
-      "basename": "Graphic knowlege",
-      "path": "Pac-Man/Graphic knowlege.md"
     },
     {
       "basename": "studying The game",
@@ -129,10 +137,6 @@
       "path": "Concepts/Linked lists.md"
     },
     {
-      "basename": "Dining Philosophoers",
-      "path": "Project/Dining Philosophoers.md"
-    },
-    {
       "basename": "OSPF network types",
       "path": "Networking/CCNA_preparations/OSPF network types.md"
     },
@@ -195,10 +199,6 @@
     {
       "basename": "codexion",
       "path": "Excalidraw/codexion.md"
-    },
-    {
-      "basename": "Extended ACLs",
-      "path": "Networking/CCNA_preparations/Extended ACLs.md"
     }
   ],
   "omittedPaths": [],
