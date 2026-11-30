@@ -43,12 +43,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Pac-Man/Well known steps.md",
+                "file": "SNMP-CCNA-Notes.md",
                 "mode": "preview",
-                "source": false
+                "source": true
               },
               "icon": "lucide-file",
-              "title": "Well known steps"
+              "title": "SNMP-CCNA-Notes"
             }
           }
         ],
@@ -245,10 +245,10 @@
       "float-search:Search obsidian in modal view": false
     }
   },
-  "active": "364eed01b939fc76",
+  "active": "1c42df63565c9d3b",
   "lastOpenFiles": [
-    "DHCP-CCNA.md",
     "Pac-Man/Well known steps.md",
+    "DHCP-CCNA.md",
     "Pac-Man/Graphic knowlege.md",
     "Project/Dining Philosophoers.md",
     "Excalidraw/prim.md",

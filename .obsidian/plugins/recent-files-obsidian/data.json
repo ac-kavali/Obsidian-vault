@@ -1,6 +1,10 @@
 {
   "recentFiles": [
     {
+      "basename": "SNMP-CCNA-Notes",
+      "path": "SNMP-CCNA-Notes.md"
+    },
+    {
       "basename": "Well known steps",
       "path": "Pac-Man/Well known steps.md"
     },
@@ -195,10 +199,6 @@
     {
       "basename": "callmemaybe",
       "path": "Excalidraw/callmemaybe.md"
-    },
-    {
-      "basename": "codexion",
-      "path": "Excalidraw/codexion.md"
     }
   ],
   "omittedPaths": [],
