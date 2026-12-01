@@ -1,6 +1,10 @@
 {
   "recentFiles": [
     {
+      "basename": "Syslog CCNA",
+      "path": "Syslog CCNA.md"
+    },
+    {
       "basename": "SNMP-CCNA-Notes",
       "path": "SNMP-CCNA-Notes.md"
     },
@@ -195,10 +199,6 @@
     {
       "basename": "CCNA_CDP_LLDP_Notes",
       "path": "Networking/CCNA_preparations/CCNA_CDP_LLDP_Notes.md"
-    },
-    {
-      "basename": "callmemaybe",
-      "path": "Excalidraw/callmemaybe.md"
     }
   ],
   "omittedPaths": [],

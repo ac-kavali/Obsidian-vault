@@ -106,8 +106,6 @@ SNMP messages carry requests, responses, or notifications between the manager an
 | **Response** | Agent → NMS | Return requested values or an error/status |
 | **Trap** | Agent → NMS | Send an unsolicited notification; no acknowledgement is expected |
 | **Inform** | Agent → NMS | Send a notification that expects an acknowledgement/response |
-| **Report** | Agent ↔ manager | Used mainly by SNMPv3 to report processing/security errors |
-
 ### Trap vs Inform
 
 | Trap | Inform |
