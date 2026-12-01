@@ -84,6 +84,10 @@ graph LR
 
 > [!note] How many VTY lines? Many switches and newer routers have **0–15** (16 sessions). Older routers have **0–4** (5 sessions). Check with `show line`.
 
+```
+so basically a line means how admin can access and configure the device and there three console a wired connection using console port that give you a cli to configure the device aux is a auxiliar way where you connect a external management device no need to a traditionnal ip connection and vty that is a remote access usig one of the telnet or ssh to manage device remotely with a connection based on ip address and username
+```
+
 ---
 
 ## 4. Prerequisite: IP reachability
