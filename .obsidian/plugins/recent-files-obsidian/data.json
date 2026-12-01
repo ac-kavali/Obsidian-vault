@@ -1,6 +1,10 @@
 {
   "recentFiles": [
     {
+      "basename": "SSH",
+      "path": "SSH.md"
+    },
+    {
       "basename": "Syslog CCNA",
       "path": "Syslog CCNA.md"
     },
@@ -195,10 +199,6 @@
     {
       "basename": "ACLs",
       "path": "Networking/CCNA_preparations/ACLs.md"
-    },
-    {
-      "basename": "CCNA_CDP_LLDP_Notes",
-      "path": "Networking/CCNA_preparations/CCNA_CDP_LLDP_Notes.md"
     }
   ],
   "omittedPaths": [],
