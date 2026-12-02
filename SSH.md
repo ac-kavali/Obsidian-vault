@@ -89,6 +89,18 @@ so basically a line means how admin can access and configure the device and ther
 ```
 
 ---
+## 4. Console port security
+
+**Console port security** protects direct, local command-line access to a network device (such as a router or switch) through its physical console port.<span style="color:rgb(0, 176, 240)"><br>Basic CLI Configuration (Cisco IOS)</span>:
+```
+line console 0
+password <strongpass>
+login
+```
+
+
+--- 
+
 
 ## 4. Prerequisite: IP reachability
 

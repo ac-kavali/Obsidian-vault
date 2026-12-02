@@ -44,7 +44,7 @@
               "type": "markdown",
               "state": {
                 "file": "SSH.md",
-                "mode": "preview",
+                "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
@@ -247,8 +247,10 @@
   },
   "active": "1c42df63565c9d3b",
   "lastOpenFiles": [
-    "Syslog CCNA.md",
+    "Excalidraw/Http.md",
     "SSH.md",
+    "Excalidraw/ssh-ccna",
+    "Syslog CCNA.md",
     "SNMP-CCNA-Notes.md",
     "Pac-Man/Well known steps.md",
     "DHCP-CCNA.md",
@@ -273,7 +275,6 @@
     "Networking/CCNA_preparations/Troubleshouting.md",
     "Excalidraw/Network_basics.md",
     "Excalidraw/Impress-me.md",
-    "Excalidraw/Http.md",
     "Pasted image 20261116113259.png",
     "Excalidraw/Bitwize.excalidraw",
     "Media/Pasted image 20261115112915.png",
@@ -292,7 +293,6 @@
     "Excalidraw/booting_process.excalidraw",
     "Networking/CCNA_preparations",
     "Excalidraw/Untitled",
-    "fr",
     "Untitled.canvas"
   ]
 }
