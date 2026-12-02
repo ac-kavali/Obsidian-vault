@@ -1,6 +1,26 @@
 {
   "recentFiles": [
     {
+      "basename": "Graphics",
+      "path": "Pac-Man/Graphics.md"
+    },
+    {
+      "basename": "Well known steps",
+      "path": "Pac-Man/Well known steps.md"
+    },
+    {
+      "basename": "studying The game",
+      "path": "Pac-Man/studying The game.md"
+    },
+    {
+      "basename": "DNS-CCNA",
+      "path": "DNS-CCNA.md"
+    },
+    {
+      "basename": "SNMP-CCNA-Notes",
+      "path": "SNMP-CCNA-Notes.md"
+    },
+    {
       "basename": "SSH",
       "path": "SSH.md"
     },
@@ -13,20 +33,8 @@
       "path": "Syslog CCNA.md"
     },
     {
-      "basename": "SNMP-CCNA-Notes",
-      "path": "SNMP-CCNA-Notes.md"
-    },
-    {
-      "basename": "Well known steps",
-      "path": "Pac-Man/Well known steps.md"
-    },
-    {
       "basename": "DHCP-CCNA",
       "path": "DHCP-CCNA.md"
-    },
-    {
-      "basename": "Graphic knowlege",
-      "path": "Pac-Man/Graphic knowlege.md"
     },
     {
       "basename": "Dining Philosophoers",
@@ -71,14 +79,6 @@
     {
       "basename": "Argparse",
       "path": "Python/Argparse.md"
-    },
-    {
-      "basename": "DNS-CCNA",
-      "path": "DNS-CCNA.md"
-    },
-    {
-      "basename": "studying The game",
-      "path": "Pac-Man/studying The game.md"
     },
     {
       "basename": "OSPF troubleshoot",

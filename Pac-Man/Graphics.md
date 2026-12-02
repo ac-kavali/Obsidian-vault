@@ -1,11 +1,16 @@
 - am getting how to use the configuration endpointes in my pov to complete the project check the conversation to know how 
 
 ## Drawing on screen 
-### How Pygame displays something
+### How MLX displays something
 ##### There are four main steps:
-1. **Get screen surface**:
+1. **Initialize MLX pointer**:
    ```py
-   screen = pygame.display.set_mode((800, 600))
+   # Import mlx
+   from mlx import Mlx
+   
+   # Initial the Mlx class
+   my_mlx = Mlx()
+   mlx_ptr = my_mlx.mlx_init()
    ```
  This creates the main display surface.
 2. **Draw on the screen**
