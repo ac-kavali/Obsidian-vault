@@ -92,12 +92,20 @@ so basically a line means how admin can access and configure the device and ther
 ## 4. Console port security
 
 **Console port security** protects direct, local command-line access to a network device (such as a router or switch) through its physical console port.<span style="color:rgb(0, 176, 240)"><br>Basic CLI Configuration (Cisco IOS)</span>:
-```
+ >Use juste password: 
+```sh
 line console 0
 password <strongpass>
 login
 ```
-
+ > Using username and password 
+ ```sh
+ # Step 1: Create user accounts in the global config
+ username admin1 secret SuperSecurePass1
+ # Step 2: Tell the console line to use that database
+ line console 0
+ (config-line) login local
+ ```
 
 --- 
 
