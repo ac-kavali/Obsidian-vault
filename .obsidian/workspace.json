@@ -43,12 +43,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Pac-Man/Graphics.md",
+                "file": "Pac-Man/studying The game.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Graphics"
+              "title": "studying The game"
             }
           }
         ],
@@ -249,6 +249,8 @@
   "lastOpenFiles": [
     "Pac-Man/Well known steps.md",
     "Pac-Man/Graphics.md",
+    "Web/cURL.md",
+    "Python/RE.md",
     "Pac-Man/studying The game.md",
     "DNS-CCNA.md",
     "SNMP-CCNA-Notes.md",
@@ -273,8 +275,6 @@
     "Networking/CCNA_preparations/OSPF Adjacencies.md",
     "Networking/CCNA_preparations/Commands.md",
     "Networking/CCNA_preparations/Troubleshouting.md",
-    "Excalidraw/Network_basics.md",
-    "Excalidraw/Impress-me.md",
     "Pasted image 20261116113259.png",
     "Excalidraw/Bitwize.excalidraw",
     "Media/Pasted image 20261115112915.png",

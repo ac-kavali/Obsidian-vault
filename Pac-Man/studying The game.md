@@ -5,7 +5,12 @@
 [help with github](https://chatgpt.com/share/6ae470e3-7778-83ea-bb8d-f6ef1d3d407d)
 
 ----
-### Pacgums (pac-dots):
+## Objects 
+**Mlx_backend** : is  a class where you initilize mlx as your backend graphic library ^mlxbackend
 
+**g**: is a [[#^mlxbackend|Mlx_backend]] Object
 
-### Super-pacgums (Power Pellets):
+**set_backend** : used to register the MLX backend used to allocate images cause [[#^images|images]].
+
+**images** : images in MLX are basically a block of memory where you store pixels before displaying them on the window. ^images
+
