@@ -66,4 +66,6 @@ What i did :
 - i added a level initializer you need to conferm if you need it or its already have its equivalent in youness code 
 - i showed the maze alone with drawing i need to understand it and merge its logic with sessions logic 
 - so you decided to put all the game info into one place and use just one game loop you should understand how you render and the keyboard event handeling please 
-- 
+
+--- 
+The point where i am is Initializing the hooks to listen for events 

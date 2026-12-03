@@ -13,4 +13,8 @@
 **set_backend** : used to register the MLX backend used to allocate images cause [[#^images|images]].
 
 **images** : images in MLX are basically a block of memory where you store pixels before displaying them on the window. ^images
+**RGBA** : its rgb plus alpha that is the capacity.
+**_on_key_press**: Rout  a key press to to the function that handle the current screen key events .
+**_on_frame**: update game
 
+**_guard(func)**: Is a like a protective layer around the callback , it add a try execpt to code like a protection when it bee called using c code

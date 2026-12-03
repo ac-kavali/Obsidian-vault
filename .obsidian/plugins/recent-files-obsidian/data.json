@@ -9,6 +9,10 @@
       "path": "Pac-Man/Well known steps.md"
     },
     {
+      "basename": "Dining Philosophoers",
+      "path": "Project/Dining Philosophoers.md"
+    },
+    {
       "basename": "Graphics",
       "path": "Pac-Man/Graphics.md"
     },
@@ -39,10 +43,6 @@
     {
       "basename": "DHCP-CCNA",
       "path": "DHCP-CCNA.md"
-    },
-    {
-      "basename": "Dining Philosophoers",
-      "path": "Project/Dining Philosophoers.md"
     },
     {
       "basename": "prim",
