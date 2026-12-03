@@ -8,7 +8,7 @@
 ## Objects 
 **Mlx_backend** : is  a class where you initilize mlx as your backend graphic library ^mlxbackend
 
-**g**: is a [[#^mlxbackend|Mlx_backend]] Object
+**g**: is a [[#^mlxbackend|Mlx_backend]] Object hold mlx as the graphic library.
 
 **set_backend** : used to register the MLX backend used to allocate images cause [[#^images|images]].
 
