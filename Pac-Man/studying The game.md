@@ -18,3 +18,32 @@
 **_on_frame**: update game
 
 **_guard(func)**: Is a like a protective layer around the callback , it add a try execpt to code like a protection when it bee called using c code
+
+**time.monotonic()** is designed to measure elapsed time reliably, and its reference point can remain consistent across a system restart, get in time in a point and time in another point and you can get the elapsed time between them in seconds
+
+**image_handle**: is the return of mlx\_xpm\_file\_to\_image() that contains the _img\_ptr_, _width_, and _higth_ and  
+
+**bake_image**: proces image and optimization, The function takes those pixels, processes them, and writes them into an MLX image.
+- using the _alpha\_threshold_ decide if the pixel should be displayed if `a>=128 `or skiped if its less.
+- 
+
+**Mlx_image**:
+
+**blit**: it copy an image to a destination imag in the memory to add the effect of paused game
+
+**spans**: Span = Tuple\[int, bytes\] instead of copying pixel by pixel we group neighboring visible pixels and put them in one span indicating the start of the span and the number of bytes
+
+**chunk**: in bake_image its used to 
+
+**start** : in bake_image used to store the start of visible spans .
+
+**write_spans**:  
+
+new_image
+
+--- 
+Questions :
+- What clear image uses ? 
+  
+- what get_data address do ? 
+  retreive informations from 

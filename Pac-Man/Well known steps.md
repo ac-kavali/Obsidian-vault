@@ -69,3 +69,9 @@ What i did :
 
 --- 
 The point where i am is Initializing the hooks to listen for events 
+
+* bake images
+* blit 
+* flip 
+* scale 
+* load 
