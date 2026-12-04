@@ -46,4 +46,10 @@ Questions :
 - What clear image uses ? 
   
 - what get_data address do ? 
-  retreive informations from 
+	retreive informations from mlx memroy block about a pixel of image memory
+- What xpm_size : 
+	   it retreive the hieght and width of a xpm image just from the file header informations
+- where ticks are used 
+	- i use it to draw efficiently the frames according the 60fps per second
+- What "new_image" do :
+	- allocate new mlx image
