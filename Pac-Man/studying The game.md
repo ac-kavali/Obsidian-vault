@@ -43,13 +43,40 @@ new_image
 
 --- 
 Questions :
-- What clear image uses ? 
+### Draw tools Explained
   
-- what get_data address do ? 
+- what `get_data` address do ? 
 	retreive informations from mlx memroy block about a pixel of image memory
-- What xpm_size : 
+- What `xpm_size` : 
 	   it retreive the hieght and width of a xpm image just from the file header informations
-- where ticks are used 
+- where `ticks` are used 
 	- i use it to draw efficiently the frames according the 60fps per second
-- What "new_image" do :
+- What `new_image` do :
 	- allocate new mlx image
+- what `offset` calculate:
+	- calculate the position of the pixel in the buffer     -> the buffer contains data in consicutive line in memory so the x and y arrent corresponding to access the buffer so we need its realy position and by identifying how much each row of pixels occupate in memory and each pixel how occupate we can get the exact position using`line` that contains how much bytes in each row and `bytepp` 
+- what `write_span` do?
+	- it takes the spans and put them in Mlximage.buffer list for future rendering 
+- `pack` vs `unpack` ? 
+	- pack returns a encoded (r,g,b,a) but unpack return a decoded r, g, b, a 
+- what `put_pixel` do ? 
+	- put a pixel in the Mlx.image buffer.
+- what `get_pixel` do ?
+	- read a pixel from the `Mlx.buffer` by its `x` and `y`
+- What `fill_rect` do?
+	- Fill a `Mlx.buff` of image with on color rgb based on its `x, y` and `heigth, width`
+- what `blit` do ? 
+	- blis stands for `block image transfer` it used to copy an mlx image at the top of another image
+- what `bake` do exactly?
+	- It takes a sequence of pixels and make compatiple with the `Mlximages` format.
+- What `load_image` do exactly?
+	- Load image used to load an image from its xpm files to a buffer
+- draw_rounded_rect 
+	- it use the mathimaticall relationship x2 + y2 = r2
+	- we make it x = racine(r2 - y2)
+	- and in the buffer based on the formla you get the x in each row to skipp
+--- 
+### Maze_drawing
+- what `build_maze_view` do:
+- What `MAX_WALL` means
+- 

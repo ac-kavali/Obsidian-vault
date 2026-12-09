@@ -145,6 +145,36 @@
       "Random.md",
       "module08.md",
       "uv env_mgm.md"
+    ],
+    "Linux": [
+      "Bash",
+      "Disk & Filesystem",
+      "Archiving & Compressing.md",
+      "Booting Process.md",
+      "Environment Variables.md",
+      "FTP.md",
+      "File Securing.md",
+      "File transfer.md",
+      "Find.md",
+      "Links.md",
+      "Linux Admin Project.md",
+      "Linux Logs.md",
+      "Linux.md",
+      "Netcat.md",
+      "Network Tools.md",
+      "Nmap.md",
+      "Package Management.md",
+      "Permissions.md",
+      "Piping.md",
+      "Redirecting.md",
+      "SSH.md",
+      "Service management.md",
+      "Setuid.md",
+      "Text Processing.md",
+      "Web Servers.md",
+      "awk.md",
+      "kali-setup.md",
+      "screen & tmux.md"
     ]
   }
 }

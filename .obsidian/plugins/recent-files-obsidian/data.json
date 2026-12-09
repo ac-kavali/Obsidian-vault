@@ -1,6 +1,18 @@
 {
   "recentFiles": [
     {
+      "basename": "DHCP-CCNA",
+      "path": "DHCP-CCNA.md"
+    },
+    {
+      "basename": "FTP",
+      "path": "Linux/FTP.md"
+    },
+    {
+      "basename": "Computing",
+      "path": "Concepts/Computing.md"
+    },
+    {
       "basename": "studying The game",
       "path": "Pac-Man/studying The game.md"
     },
@@ -39,10 +51,6 @@
     {
       "basename": "Syslog CCNA",
       "path": "Syslog CCNA.md"
-    },
-    {
-      "basename": "DHCP-CCNA",
-      "path": "DHCP-CCNA.md"
     },
     {
       "basename": "prim",
@@ -137,10 +145,6 @@
       "path": "Concepts/Bitwize.md"
     },
     {
-      "basename": "Computing",
-      "path": "Concepts/Computing.md"
-    },
-    {
       "basename": "File Discriptor",
       "path": "Concepts/File Discriptor.md"
     },
@@ -195,10 +199,6 @@
     {
       "basename": "IPv6",
       "path": "Networking/CCNA_preparations/IPv6.md"
-    },
-    {
-      "basename": "github",
-      "path": "github.md"
     }
   ],
   "omittedPaths": [],
