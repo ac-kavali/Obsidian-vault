@@ -1,6 +1,30 @@
 {
   "recentFiles": [
     {
+      "basename": "Http",
+      "path": "Excalidraw/Http.md"
+    },
+    {
+      "basename": "Web servers",
+      "path": "Web/WebServer/Web servers.md"
+    },
+    {
+      "basename": "HTTP",
+      "path": "Web/HTTP.md"
+    },
+    {
+      "basename": "Introduction",
+      "path": "Web/Introduction.md"
+    },
+    {
+      "basename": "SSH",
+      "path": "SSH.md"
+    },
+    {
+      "basename": "SNMP-CCNA-Notes",
+      "path": "SNMP-CCNA-Notes.md"
+    },
+    {
       "basename": "DHCP-CCNA",
       "path": "DHCP-CCNA.md"
     },
@@ -35,18 +59,6 @@
     {
       "basename": "DNS-CCNA",
       "path": "DNS-CCNA.md"
-    },
-    {
-      "basename": "SNMP-CCNA-Notes",
-      "path": "SNMP-CCNA-Notes.md"
-    },
-    {
-      "basename": "SSH",
-      "path": "SSH.md"
-    },
-    {
-      "basename": "Http",
-      "path": "Excalidraw/Http.md"
     },
     {
       "basename": "Syslog CCNA",
@@ -187,18 +199,6 @@
     {
       "basename": "pointer to pointer",
       "path": "Concepts/pointer to pointer.md"
-    },
-    {
-      "basename": "NTP",
-      "path": "Networking/CCNA_preparations/NTP.md"
-    },
-    {
-      "basename": "General Informations",
-      "path": "Networking/CCNA_preparations/General Informations.md"
-    },
-    {
-      "basename": "IPv6",
-      "path": "Networking/CCNA_preparations/IPv6.md"
     }
   ],
   "omittedPaths": [],
