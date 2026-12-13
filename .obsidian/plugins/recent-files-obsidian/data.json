@@ -1,6 +1,18 @@
 {
   "recentFiles": [
     {
+      "basename": "ACLs",
+      "path": "Networking/CCNA_preparations/ACLs.md"
+    },
+    {
+      "basename": "CCNA_CDP_LLDP_Notes",
+      "path": "Networking/CCNA_preparations/CCNA_CDP_LLDP_Notes.md"
+    },
+    {
+      "basename": "SSH",
+      "path": "SSH.md"
+    },
+    {
       "basename": "Http",
       "path": "Excalidraw/Http.md"
     },
@@ -15,10 +27,6 @@
     {
       "basename": "Introduction",
       "path": "Web/Introduction.md"
-    },
-    {
-      "basename": "SSH",
-      "path": "SSH.md"
     },
     {
       "basename": "SNMP-CCNA-Notes",
@@ -191,14 +199,6 @@
     {
       "basename": "Bitwize",
       "path": "Excalidraw/Bitwize.excalidraw"
-    },
-    {
-      "basename": "ARP",
-      "path": "Excalidraw/ARP.md"
-    },
-    {
-      "basename": "pointer to pointer",
-      "path": "Concepts/pointer to pointer.md"
     }
   ],
   "omittedPaths": [],

@@ -43,12 +43,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "SSH.md",
+                "file": "Networking/CCNA_preparations/ACLs.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "SSH"
+              "title": "ACLs"
             }
           },
           {
@@ -64,7 +64,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -223,7 +223,7 @@
       {
         "id": "18b915b080dd329c",
         "type": "tabs",
-        "dimension": 33.53552859618718,
+        "dimension": 33.53552859618717,
         "children": [
           {
             "id": "9fa10d8f867ed010",
@@ -257,12 +257,14 @@
       "float-search:Search obsidian in modal view": false
     }
   },
-  "active": "fd3a910c8ea450bd",
+  "active": "7a49b6452bee1413",
   "lastOpenFiles": [
+    "Networking/CCNA_preparations/CCNA_CDP_LLDP_Notes.md",
+    "SSH.md",
+    "Excalidraw/Http.md",
     "Web/WebServer/Web servers.md",
     "Web/HTTP.md",
     "Web/Introduction.md",
-    "SSH.md",
     "SNMP-CCNA-Notes.md",
     "DHCP-CCNA.md",
     "Linux/FTP.md",
@@ -274,7 +276,6 @@
     "Web/cURL.md",
     "Python/RE.md",
     "DNS-CCNA.md",
-    "Excalidraw/Http.md",
     "Excalidraw/ssh-ccna",
     "Syslog CCNA.md",
     "Excalidraw/prim.md",
@@ -285,7 +286,6 @@
     "Python/Enum.md",
     "Python/Dataclass.md",
     "Python/Variables and datatypes.md",
-    "Python/Comprhensive.md",
     "Media/dora-cast.png",
     "Pasted image 20261116113259.png",
     "Excalidraw/Bitwize.excalidraw",
