@@ -142,7 +142,7 @@
       {
         "id": "2b5c95463662bc95",
         "type": "tabs",
-        "dimension": 62.59259259259259,
+        "dimension": 66.46447140381284,
         "children": [
           {
             "id": "6f1f7733ce304638",
@@ -223,7 +223,7 @@
       {
         "id": "18b915b080dd329c",
         "type": "tabs",
-        "dimension": 37.407407407407405,
+        "dimension": 33.53552859618718,
         "children": [
           {
             "id": "9fa10d8f867ed010",
@@ -239,7 +239,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 284.5
+    "width": 355.0740966796875
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -257,7 +257,7 @@
       "float-search:Search obsidian in modal view": false
     }
   },
-  "active": "865d994a4321abe7",
+  "active": "fd3a910c8ea450bd",
   "lastOpenFiles": [
     "Web/WebServer/Web servers.md",
     "Web/HTTP.md",
