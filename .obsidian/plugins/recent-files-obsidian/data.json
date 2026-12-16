@@ -1,6 +1,10 @@
 {
   "recentFiles": [
     {
+      "basename": "Untitled",
+      "path": "Untitled.md"
+    },
+    {
       "basename": "ACLs",
       "path": "Networking/CCNA_preparations/ACLs.md"
     },
@@ -195,10 +199,6 @@
     {
       "basename": "ARP",
       "path": "Networking/ARP.md"
-    },
-    {
-      "basename": "Bitwize",
-      "path": "Excalidraw/Bitwize.excalidraw"
     }
   ],
   "omittedPaths": [],
