@@ -1,12 +1,12 @@
 {
   "recentFiles": [
     {
-      "basename": "Untitled",
-      "path": "Untitled.md"
-    },
-    {
       "basename": "ACLs",
       "path": "Networking/CCNA_preparations/ACLs.md"
+    },
+    {
+      "basename": "Http",
+      "path": "Excalidraw/Http.md"
     },
     {
       "basename": "CCNA_CDP_LLDP_Notes",
@@ -15,10 +15,6 @@
     {
       "basename": "SSH",
       "path": "SSH.md"
-    },
-    {
-      "basename": "Http",
-      "path": "Excalidraw/Http.md"
     },
     {
       "basename": "Web servers",
