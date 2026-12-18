@@ -43,12 +43,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Networking/CCNA_preparations/ACLs.md",
+                "file": "Untitled.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ACLs"
+              "title": "Untitled"
             }
           }
         ],
@@ -117,8 +117,7 @@
               "title": "Recent Files"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "horizontal",
@@ -248,9 +247,9 @@
   },
   "active": "865d994a4321abe7",
   "lastOpenFiles": [
-    "Excalidraw/Http.md",
-    "Untitled.md",
     "Networking/CCNA_preparations/ACLs.md",
+    "Untitled.md",
+    "Excalidraw/Http.md",
     "Networking/CCNA_preparations/CCNA_CDP_LLDP_Notes.md",
     "SSH.md",
     "Web/WebServer/Web servers.md",
