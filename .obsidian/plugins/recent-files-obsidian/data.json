@@ -1,12 +1,28 @@
 {
   "recentFiles": [
     {
-      "basename": "Static NAT",
-      "path": "Static NAT.md"
+      "basename": "TFTP&FTP",
+      "path": "TFTP&FTP.md"
+    },
+    {
+      "basename": "copynewiosimage",
+      "path": "copynewiosimage.jpeg"
+    },
+    {
+      "basename": "Syslog CCNA",
+      "path": "Syslog CCNA.md"
     },
     {
       "basename": "Static One-to-One NAT Address Guide",
       "path": "Static One-to-One NAT Address Guide.png"
+    },
+    {
+      "basename": "Pasted image 20261219090938",
+      "path": "Pasted image 20261219090938.png"
+    },
+    {
+      "basename": "Static NAT",
+      "path": "Static NAT.md"
     },
     {
       "basename": "Computing",
@@ -63,14 +79,6 @@
     {
       "basename": "tftp_and_ftp_commands",
       "path": "Media/tftp_and_ftp_commands.png"
-    },
-    {
-      "basename": "TFTP&FTP",
-      "path": "TFTP&FTP.md"
-    },
-    {
-      "basename": "Syslog CCNA",
-      "path": "Syslog CCNA.md"
     },
     {
       "basename": "ACLs",
@@ -191,14 +199,6 @@
     {
       "basename": "Network_basics",
       "path": "Excalidraw/Network_basics.md"
-    },
-    {
-      "basename": "Impress-me",
-      "path": "Excalidraw/Impress-me.md"
-    },
-    {
-      "basename": "DNS",
-      "path": "Networking/DNS.md"
     }
   ],
   "omittedPaths": [],

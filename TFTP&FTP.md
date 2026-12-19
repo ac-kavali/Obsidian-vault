@@ -8,3 +8,5 @@ the difference between the ftp and tftp is you should configure user and pass if
 4. use `reload` to reboot the device 
 5. you can delete the old image using `delete flash:<old-image>`
 ![[tftp_and_ftp_commands.png]]
+
+![[copynewiosimage.jpeg|755]]
