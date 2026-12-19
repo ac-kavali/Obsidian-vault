@@ -5,6 +5,14 @@
       "path": "Static NAT.md"
     },
     {
+      "basename": "Static One-to-One NAT Address Guide",
+      "path": "Static One-to-One NAT Address Guide.png"
+    },
+    {
+      "basename": "Computing",
+      "path": "Concepts/Computing.md"
+    },
+    {
       "basename": "nat",
       "path": "Media/nat.png"
     },
@@ -105,10 +113,6 @@
       "path": "Linux/FTP.md"
     },
     {
-      "basename": "Computing",
-      "path": "Concepts/Computing.md"
-    },
-    {
       "basename": "Well known steps",
       "path": "Pac-Man/Well known steps.md"
     },
@@ -195,10 +199,6 @@
     {
       "basename": "DNS",
       "path": "Networking/DNS.md"
-    },
-    {
-      "basename": "Books Stations",
-      "path": "Books Stations.md"
     }
   ],
   "omittedPaths": [],
