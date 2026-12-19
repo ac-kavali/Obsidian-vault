@@ -1,12 +1,20 @@
 {
   "recentFiles": [
     {
+      "basename": "copynewiosimage",
+      "path": "Media/copynewiosimage.jpeg"
+    },
+    {
+      "basename": "Pasted image 20261219090938",
+      "path": "Media/Pasted image 20261219090938.png"
+    },
+    {
       "basename": "TFTP&FTP",
       "path": "TFTP&FTP.md"
     },
     {
-      "basename": "copynewiosimage",
-      "path": "copynewiosimage.jpeg"
+      "basename": "Static NAT",
+      "path": "Static NAT.md"
     },
     {
       "basename": "Syslog CCNA",
@@ -14,15 +22,7 @@
     },
     {
       "basename": "Static One-to-One NAT Address Guide",
-      "path": "Static One-to-One NAT Address Guide.png"
-    },
-    {
-      "basename": "Pasted image 20261219090938",
-      "path": "Pasted image 20261219090938.png"
-    },
-    {
-      "basename": "Static NAT",
-      "path": "Static NAT.md"
+      "path": "Media/Static One-to-One NAT Address Guide.png"
     },
     {
       "basename": "Computing",
