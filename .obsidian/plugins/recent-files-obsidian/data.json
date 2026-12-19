@@ -1,8 +1,68 @@
 {
   "recentFiles": [
     {
-      "basename": "Untitled",
-      "path": "Untitled.md"
+      "basename": "Static NAT",
+      "path": "Static NAT.md"
+    },
+    {
+      "basename": "nat",
+      "path": "Media/nat.png"
+    },
+    {
+      "basename": "studying The game",
+      "path": "Pac-Man/studying The game.md"
+    },
+    {
+      "basename": "Pasted image 20260809201330",
+      "path": "Media/Pasted image 20260809201330.png"
+    },
+    {
+      "basename": "Pasted image 20260809201318",
+      "path": "Media/Pasted image 20260809201318.png"
+    },
+    {
+      "basename": "Pasted Image 20260803101746_650",
+      "path": "Media/Pasted Image 20260803101746_650.png"
+    },
+    {
+      "basename": "Pasted image 20260802125130",
+      "path": "Media/Pasted image 20260802125130.png"
+    },
+    {
+      "basename": "Pasted Image 20260731132100_208",
+      "path": "Media/Pasted Image 20260731132100_208.png"
+    },
+    {
+      "basename": "Pasted Image 20260712232158_962",
+      "path": "Media/Pasted Image 20260712232158_962.png"
+    },
+    {
+      "basename": "Pasted Image 20260712232135_032",
+      "path": "Media/Pasted Image 20260712232135_032.png"
+    },
+    {
+      "basename": "Pasted Image 20260712214855_866",
+      "path": "Media/Pasted Image 20260712214855_866.png"
+    },
+    {
+      "basename": "Pasted image 20260809201714",
+      "path": "Media/Pasted image 20260809201714.png"
+    },
+    {
+      "basename": "Pasted Image 20260712232454_022",
+      "path": "Media/Pasted Image 20260712232454_022.png"
+    },
+    {
+      "basename": "tftp_and_ftp_commands",
+      "path": "Media/tftp_and_ftp_commands.png"
+    },
+    {
+      "basename": "TFTP&FTP",
+      "path": "TFTP&FTP.md"
+    },
+    {
+      "basename": "Syslog CCNA",
+      "path": "Syslog CCNA.md"
     },
     {
       "basename": "ACLs",
@@ -49,10 +109,6 @@
       "path": "Concepts/Computing.md"
     },
     {
-      "basename": "studying The game",
-      "path": "Pac-Man/studying The game.md"
-    },
-    {
       "basename": "Well known steps",
       "path": "Pac-Man/Well known steps.md"
     },
@@ -71,10 +127,6 @@
     {
       "basename": "DNS-CCNA",
       "path": "DNS-CCNA.md"
-    },
-    {
-      "basename": "Syslog CCNA",
-      "path": "Syslog CCNA.md"
     },
     {
       "basename": "prim",
@@ -147,58 +199,6 @@
     {
       "basename": "Books Stations",
       "path": "Books Stations.md"
-    },
-    {
-      "basename": "MaZe",
-      "path": "Project/MaZe.md"
-    },
-    {
-      "basename": "Printf",
-      "path": "Project/Printf.md"
-    },
-    {
-      "basename": "Libft",
-      "path": "Project/Libft.md"
-    },
-    {
-      "basename": "GNL",
-      "path": "Project/GNL.md"
-    },
-    {
-      "basename": "Bitwize",
-      "path": "Concepts/Bitwize.md"
-    },
-    {
-      "basename": "File Discriptor",
-      "path": "Concepts/File Discriptor.md"
-    },
-    {
-      "basename": "GDB",
-      "path": "Concepts/GDB.md"
-    },
-    {
-      "basename": "Linked lists",
-      "path": "Concepts/Linked lists.md"
-    },
-    {
-      "basename": "OSPF network types",
-      "path": "Networking/CCNA_preparations/OSPF network types.md"
-    },
-    {
-      "basename": "Switch",
-      "path": "Networking/Switch.md"
-    },
-    {
-      "basename": "Basics",
-      "path": "Networking/Basics.md"
-    },
-    {
-      "basename": "Application, Presentation",
-      "path": "Networking/Application, Presentation.md"
-    },
-    {
-      "basename": "ARP",
-      "path": "Networking/ARP.md"
     }
   ],
   "omittedPaths": [],
