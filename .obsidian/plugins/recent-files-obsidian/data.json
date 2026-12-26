@@ -1,104 +1,96 @@
 {
   "recentFiles": [
     {
-      "basename": "copynewiosimage",
-      "path": "Media/copynewiosimage.jpeg"
+      "basename": "model",
+      "path": "Media/model.png"
     },
     {
-      "basename": "Pasted image 20261219090938",
-      "path": "Media/Pasted image 20261219090938.png"
+      "basename": "RAG",
+      "path": "RAG.md"
     },
     {
-      "basename": "TFTP&FTP",
-      "path": "TFTP&FTP.md"
+      "basename": "Pasted Image 20261226090942_754",
+      "path": "Media/Pasted Image 20261226090942_754.png"
     },
     {
-      "basename": "Static NAT",
-      "path": "Static NAT.md"
+      "basename": "RAG",
+      "path": "Excalidraw/RAG.md"
     },
     {
-      "basename": "Syslog CCNA",
-      "path": "Syslog CCNA.md"
+      "basename": "vision",
+      "path": "Excalidraw/vision.md"
     },
     {
-      "basename": "Static One-to-One NAT Address Guide",
-      "path": "Media/Static One-to-One NAT Address Guide.png"
+      "basename": "Books Stations",
+      "path": "Books Stations.md"
+    },
+    {
+      "basename": "callmemaybe",
+      "path": "Excalidraw/callmemaybe.md"
     },
     {
       "basename": "Computing",
       "path": "Concepts/Computing.md"
     },
     {
-      "basename": "nat",
-      "path": "Media/nat.png"
+      "basename": "RAG ressources",
+      "path": "RAG ressources.md"
     },
     {
-      "basename": "studying The game",
-      "path": "Pac-Man/studying The game.md"
+      "basename": "ARP",
+      "path": "Excalidraw/ARP.md"
     },
     {
-      "basename": "Pasted image 20260809201330",
-      "path": "Media/Pasted image 20260809201330.png"
-    },
-    {
-      "basename": "Pasted image 20260809201318",
-      "path": "Media/Pasted image 20260809201318.png"
-    },
-    {
-      "basename": "Pasted Image 20260803101746_650",
-      "path": "Media/Pasted Image 20260803101746_650.png"
-    },
-    {
-      "basename": "Pasted image 20260802125130",
-      "path": "Media/Pasted image 20260802125130.png"
-    },
-    {
-      "basename": "Pasted Image 20260731132100_208",
-      "path": "Media/Pasted Image 20260731132100_208.png"
-    },
-    {
-      "basename": "Pasted Image 20260712232158_962",
-      "path": "Media/Pasted Image 20260712232158_962.png"
-    },
-    {
-      "basename": "Pasted Image 20260712232135_032",
-      "path": "Media/Pasted Image 20260712232135_032.png"
-    },
-    {
-      "basename": "Pasted Image 20260712214855_866",
-      "path": "Media/Pasted Image 20260712214855_866.png"
-    },
-    {
-      "basename": "Pasted image 20260809201714",
-      "path": "Media/Pasted image 20260809201714.png"
-    },
-    {
-      "basename": "Pasted Image 20260712232454_022",
-      "path": "Media/Pasted Image 20260712232454_022.png"
-    },
-    {
-      "basename": "tftp_and_ftp_commands",
-      "path": "Media/tftp_and_ftp_commands.png"
-    },
-    {
-      "basename": "ACLs",
-      "path": "Networking/CCNA_preparations/ACLs.md"
+      "basename": "Bitwize",
+      "path": "Excalidraw/Bitwize.excalidraw"
     },
     {
       "basename": "Http",
       "path": "Excalidraw/Http.md"
     },
     {
-      "basename": "CCNA_CDP_LLDP_Notes",
-      "path": "Networking/CCNA_preparations/CCNA_CDP_LLDP_Notes.md"
+      "basename": "Network_basics",
+      "path": "Excalidraw/Network_basics.md"
     },
     {
-      "basename": "SSH",
-      "path": "SSH.md"
+      "basename": "lldp_cdp",
+      "path": "Excalidraw/lldp_cdp.md"
     },
     {
-      "basename": "Web servers",
-      "path": "Web/WebServer/Web servers.md"
+      "basename": "subnetting",
+      "path": "Excalidraw/subnetting.md"
+    },
+    {
+      "basename": "rcp_game-d",
+      "path": "Excalidraw/rcp_game-d.md"
+    },
+    {
+      "basename": "python_discorver#1",
+      "path": "Excalidraw/python_discorver#1.excalidraw"
+    },
+    {
+      "basename": "fr_illustration",
+      "path": "Excalidraw/fr_illustration.md"
+    },
+    {
+      "basename": "prim",
+      "path": "Excalidraw/prim.md"
+    },
+    {
+      "basename": "Introduction",
+      "path": "Web/SQL/Introduction.md"
+    },
+    {
+      "basename": "Constraints",
+      "path": "Web/SQL/Constraints.md"
+    },
+    {
+      "basename": "Get started",
+      "path": "Web/CSS/Get started.md"
+    },
+    {
+      "basename": "Get_started",
+      "path": "Web/Burpsuite/Get_started.md"
     },
     {
       "basename": "HTTP",
@@ -109,96 +101,104 @@
       "path": "Web/Introduction.md"
     },
     {
-      "basename": "SNMP-CCNA-Notes",
-      "path": "SNMP-CCNA-Notes.md"
+      "basename": "github",
+      "path": "github.md"
     },
     {
-      "basename": "DHCP-CCNA",
-      "path": "DHCP-CCNA.md"
+      "basename": "NAT",
+      "path": "Networking/CCNA_preparations/NAT.md"
     },
     {
-      "basename": "FTP",
-      "path": "Linux/FTP.md"
+      "basename": "DB-CRUD",
+      "path": "Web/SQL/DB-CRUD.md"
     },
     {
-      "basename": "Well known steps",
-      "path": "Pac-Man/Well known steps.md"
+      "basename": "Web Exploite",
+      "path": "Web/Web Exploite.md"
     },
     {
-      "basename": "Graphics",
-      "path": "Pac-Man/Graphics.md"
+      "basename": "Python Backend",
+      "path": "Web/Python Backend.md"
     },
     {
-      "basename": "Dining Philosophoers",
-      "path": "Project/Dining Philosophoers.md"
+      "basename": "Postgresql",
+      "path": "Web/Postgresql.md"
     },
     {
-      "basename": "RE",
-      "path": "Python/RE.md"
+      "basename": "cURL",
+      "path": "Web/cURL.md"
     },
     {
-      "basename": "DNS-CCNA",
-      "path": "DNS-CCNA.md"
+      "basename": "MySQL Setup",
+      "path": "Web/SQL/MySQL Setup.md"
     },
     {
-      "basename": "prim",
-      "path": "Excalidraw/prim.md"
+      "basename": "Joins",
+      "path": "Web/SQL/Joins.md"
     },
     {
-      "basename": "uv env_mgm",
-      "path": "Python/uv env_mgm.md"
+      "basename": "Relationships",
+      "path": "Web/SQL/Relationships.md"
     },
     {
-      "basename": "File handling",
-      "path": "Python/File handling.md"
+      "basename": "Information_schema",
+      "path": "Web/SQL/Information_schema.md"
     },
     {
-      "basename": "Discover python",
-      "path": "Python/Discover python.md"
+      "basename": "Import database",
+      "path": "Web/SQL/Import database.md"
     },
     {
-      "basename": "Operators",
-      "path": "Python/Operators.md"
+      "basename": "DB-Keys",
+      "path": "Web/SQL/DB-Keys.md"
     },
     {
-      "basename": "Enum",
-      "path": "Python/Enum.md"
+      "basename": "TFTP&FTP",
+      "path": "Networking/CCNA_preparations/TFTP&FTP.md"
     },
     {
-      "basename": "Dataclass",
-      "path": "Python/Dataclass.md"
+      "basename": "Inode",
+      "path": "Linux/Disk & Filesystem/Inode.md"
     },
     {
-      "basename": "Variables and datatypes",
-      "path": "Python/Variables and datatypes.md"
+      "basename": "51z24BHjLuL",
+      "path": "Media/51z24BHjLuL.jpg"
     },
     {
-      "basename": "Comprhensive",
-      "path": "Python/Comprhensive.md"
+      "basename": "file & operators",
+      "path": "Linux/Bash/file & operators.md"
     },
     {
-      "basename": "Argparse",
-      "path": "Python/Argparse.md"
+      "basename": "Variables",
+      "path": "Linux/Bash/Variables.md"
     },
     {
-      "basename": "OSPF troubleshoot",
-      "path": "Networking/CCNA_preparations/OSPF troubleshoot.md"
+      "basename": "bash instructions",
+      "path": "Linux/Bash/bash instructions.md"
     },
     {
-      "basename": "OSPF Adjacencies",
-      "path": "Networking/CCNA_preparations/OSPF Adjacencies.md"
+      "basename": "Top Commands",
+      "path": "Linux/Bash/Top Commands.md"
     },
     {
-      "basename": "Commands",
-      "path": "Networking/CCNA_preparations/Commands.md"
+      "basename": "Substitution",
+      "path": "Linux/Bash/Substitution.md"
     },
     {
-      "basename": "Troubleshouting",
-      "path": "Networking/CCNA_preparations/Troubleshouting.md"
+      "basename": "Standard Streams",
+      "path": "Linux/Bash/Standard Streams.md"
     },
     {
-      "basename": "Network_basics",
-      "path": "Excalidraw/Network_basics.md"
+      "basename": "Loops",
+      "path": "Linux/Bash/Loops.md"
+    },
+    {
+      "basename": "If statement",
+      "path": "Linux/Bash/If statement.md"
+    },
+    {
+      "basename": "First scirpt",
+      "path": "Linux/Bash/First scirpt.md"
     }
   ],
   "omittedPaths": [],

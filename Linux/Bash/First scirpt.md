@@ -74,18 +74,21 @@ The **shebang** (`#!`) is the first line that tells the system which interpreter
 - Must be the very first line (no blank lines before it)
 - Must start with `#!` followed by the path to bash
 
+**WRONG - comment before the shebang**
 ```bash
-# CORRECT
+#script description
 #!/bin/bash
 echo "Hello"
+```
+**WRONG - blank line before shebang**
+```bash
 
-# WRONG - blank line before shebang
- 
 #!/bin/bash
 echo "Hello"
-
-# WRONG - space before shebang
- #!/bin/bash
+```
+**WRONG - space before shebang**
+```bash
+#!/bin/bash
 echo "Hello"
 ```
 

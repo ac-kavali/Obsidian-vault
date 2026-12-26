@@ -790,4 +790,4 @@ interface g0/0
 
 ---
 
-_Related notes: [[ARP]], [[DNS]], [[Subnetting]], [[VLANs and Inter-VLAN Routing]], [[DHCP Snooping]], [[IPv6 SLAAC and DHCPv6]]_
+_Related notes: [[ARP]], [[DNS]], [[Excalidraw/subnetting]], [[VLANs and Inter-VLAN Routing]], [[DHCP Snooping]], [[IPv6 SLAAC and DHCPv6]]_

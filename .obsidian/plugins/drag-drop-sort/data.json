@@ -35,16 +35,11 @@
       "Python",
       "Web",
       "filesystem&nav",
-      "Books Stations.md",
       "github.md",
       "Pac-Man",
-      "DHCP-CCNA.md",
-      "DNS-CCNA.md",
-      "SNMP-CCNA-Notes.md",
-      "SSH.md",
-      "Syslog CCNA.md",
-      "TFTP&FTP.md",
-      "Static NAT.md"
+      "Books Stations.md",
+      "RAG ressources.md",
+      "RAG.md"
     ],
     "Web/JavaScript": [
       "Introduction.md",
@@ -96,8 +91,10 @@
       "fr_illustration.md",
       "python_discorver#1.excalidraw",
       "rcp_game-d.md",
+      "ssh-ccna",
       "subnetting.md",
-      "vision.md"
+      "vision.md",
+      "lldp_cdp.md"
     ],
     "Networking/CCNA_preparations": [
       "General Informations.md",
@@ -287,6 +284,20 @@
       "pngegg.png",
       "power-on.png",
       "profile.svg"
+    ],
+    "Linux/Bash": [
+      "Bash.md",
+      "Variables.md",
+      "Data types.md",
+      "First scirpt.md",
+      "If statement.md",
+      "Loops.md",
+      "Script Execution.md",
+      "Standard Streams.md",
+      "Substitution.md",
+      "Top Commands.md",
+      "bash instructions.md",
+      "file & operators.md"
     ]
   }
 }

@@ -54,7 +54,7 @@ Ctrl + r
 
  Show difference between two text files
 ```bash
-diff file.txt
+diff file1.txt file2.txt
 ```
 
  List files sorted by time (reverse order)

@@ -16,7 +16,10 @@
               "state": {
                 "file": "Concepts/Computing.md",
                 "mode": "preview",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "pinned": true,
               "icon": "lucide-file",
@@ -24,19 +27,80 @@
             }
           },
           {
-            "id": "1c42df63565c9d3b",
+            "id": "74f21882c42babfb",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Excalidraw/callmemaybe.md"
+              },
+              "pinned": true,
+              "icon": "excalidraw-icon",
+              "title": "callmemaybe"
+            }
+          },
+          {
+            "id": "f60c62a8d3811b2d",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Excalidraw/vision.md"
+              },
+              "pinned": true,
+              "icon": "excalidraw-icon",
+              "title": "vision"
+            }
+          },
+          {
+            "id": "0bd481dfe3d12a57",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Excalidraw/RAG.md"
+              },
+              "pinned": true,
+              "icon": "excalidraw-icon",
+              "title": "RAG"
+            }
+          },
+          {
+            "id": "4aa2a667c507e2a6",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "RAG.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "pinned": true,
+              "icon": "lucide-file",
+              "title": "RAG"
+            }
+          },
+          {
+            "id": "4c55a4c93d27efc3",
             "type": "leaf",
             "state": {
               "type": "image",
               "state": {
-                "file": "Media/copynewiosimage.jpeg"
+                "file": "Media/model.png"
               },
               "icon": "lucide-image",
-              "title": "copynewiosimage"
+              "title": "model"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 5
       }
     ],
     "direction": "vertical"
@@ -105,7 +169,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 271.5
+    "width": 239.5
   },
   "right": {
     "id": "10424350b623bef2",
@@ -229,47 +293,47 @@
       "float-search:Search obsidian in modal view": false
     }
   },
-  "active": "364eed01b939fc76",
+  "active": "fd3a910c8ea450bd",
   "lastOpenFiles": [
-    "Media/Pasted image 20261219090938.png",
-    "Media/copynewiosimage.jpeg",
-    "TFTP&FTP.md",
-    "Static NAT.md",
-    "Syslog CCNA.md",
-    "Media/Static One-to-One NAT Address Guide.png",
+    "RAG.md",
+    "Media/model.png",
+    "Media/Pasted Image 20261226090942_754.png",
+    "Excalidraw/RAG.md",
+    "Media/Pasted Image 20261226033731_007.png",
+    "Media/Pasted Image 20261226033702_261.png",
+    "Excalidraw/vision.md",
+    "Books Stations.md",
+    "Excalidraw/callmemaybe.md",
     "Concepts/Computing.md",
-    "Media/nat.png",
-    "Pac-Man/studying The game.md",
-    "Media/Pasted image 20260809201330.png",
-    "Media/Pasted image 20260809201318.png",
-    "Media/Pasted Image 20260803101746_650.png",
-    "Media/Pasted image 20260802125130.png",
-    "Media/Pasted Image 20260731132100_208.png",
-    "Media/Pasted Image 20260712232158_962.png",
-    "Networking/CCNA_preparations/ACLs.md",
+    "Excalidraw/Untitled.md",
+    "RAG ressources.md",
+    "Excalidraw/ARP.md",
+    "Excalidraw/Bitwize.excalidraw",
     "Excalidraw/Http.md",
-    "Networking/CCNA_preparations/CCNA_CDP_LLDP_Notes.md",
-    "SSH.md",
-    "Web/WebServer/Web servers.md",
+    "Excalidraw/Network_basics.md",
+    "Excalidraw/lldp_cdp.md",
+    "Excalidraw/subnetting.md",
+    "Excalidraw/rcp_game-d.md",
+    "Excalidraw/python_discorver#1.excalidraw",
+    "Excalidraw/fr_illustration.md",
+    "Excalidraw/prim.md",
+    "Web/SQL/Introduction.md",
+    "Web/SQL/Constraints.md",
+    "Web/CSS/Get started.md",
+    "Web/Burpsuite/Get_started.md",
     "Web/HTTP.md",
     "Web/Introduction.md",
-    "SNMP-CCNA-Notes.md",
-    "DHCP-CCNA.md",
-    "Linux/FTP.md",
-    "Pac-Man/Well known steps.md",
-    "Pac-Man/Graphics.md",
-    "Project/Dining Philosophoers.md",
-    "Web/cURL.md",
-    "Python/RE.md",
-    "DNS-CCNA.md",
+    "github.md",
+    "Networking/CCNA_preparations/NAT.md",
+    "Web/SQL/DB-CRUD.md",
+    "Media/51z24BHjLuL.jpg",
+    "Media/copynewiosimage.jpeg",
+    "Media/Pasted image 20261219090938.png",
+    "Media/Static One-to-One NAT Address Guide.png",
+    "Media/nat.png",
+    "Media/Pasted image 20260809201330.png",
     "Excalidraw/ssh-ccna",
-    "Excalidraw/prim.md",
-    "Python/uv env_mgm.md",
-    "Python/File handling.md",
-    "Python/Discover python.md",
-    "Excalidraw/Bitwize.excalidraw",
     "Pac-Man",
-    "Excalidraw/python_discorver#1.excalidraw",
     "Web/HTB",
     "Web/Vulns",
     "Networking/CCNA_preparations/my_inswers",
