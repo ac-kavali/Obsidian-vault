@@ -86,21 +86,9 @@
               "icon": "lucide-file",
               "title": "RAG"
             }
-          },
-          {
-            "id": "4c55a4c93d27efc3",
-            "type": "leaf",
-            "state": {
-              "type": "image",
-              "state": {
-                "file": "Media/model.png"
-              },
-              "icon": "lucide-image",
-              "title": "model"
-            }
           }
         ],
-        "currentTab": 5
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -293,12 +281,12 @@
       "float-search:Search obsidian in modal view": false
     }
   },
-  "active": "fd3a910c8ea450bd",
+  "active": "4aa2a667c507e2a6",
   "lastOpenFiles": [
+    "Excalidraw/RAG.md",
     "RAG.md",
     "Media/model.png",
     "Media/Pasted Image 20261226090942_754.png",
-    "Excalidraw/RAG.md",
     "Media/Pasted Image 20261226033731_007.png",
     "Media/Pasted Image 20261226033702_261.png",
     "Excalidraw/vision.md",
