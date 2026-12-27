@@ -2,11 +2,39 @@
   "recentFiles": [
     {
       "basename": "RAG",
-      "path": "RAG.md"
+      "path": "Excalidraw/RAG.md"
+    },
+    {
+      "basename": "Argparse",
+      "path": "Python/Argparse.md"
+    },
+    {
+      "basename": "Discover python",
+      "path": "Python/Discover python.md"
     },
     {
       "basename": "RAG",
-      "path": "Excalidraw/RAG.md"
+      "path": "RAG.md"
+    },
+    {
+      "basename": "RAG ressources",
+      "path": "RAG ressources.md"
+    },
+    {
+      "basename": "Books Stations",
+      "path": "Books Stations.md"
+    },
+    {
+      "basename": "github",
+      "path": "github.md"
+    },
+    {
+      "basename": "Projects",
+      "path": "Project/Projects.md"
+    },
+    {
+      "basename": "callmemaybe",
+      "path": "Excalidraw/callmemaybe.md"
     },
     {
       "basename": "model",
@@ -21,20 +49,8 @@
       "path": "Excalidraw/vision.md"
     },
     {
-      "basename": "Books Stations",
-      "path": "Books Stations.md"
-    },
-    {
-      "basename": "callmemaybe",
-      "path": "Excalidraw/callmemaybe.md"
-    },
-    {
       "basename": "Computing",
       "path": "Concepts/Computing.md"
-    },
-    {
-      "basename": "RAG ressources",
-      "path": "RAG ressources.md"
     },
     {
       "basename": "ARP",
@@ -99,10 +115,6 @@
     {
       "basename": "Introduction",
       "path": "Web/Introduction.md"
-    },
-    {
-      "basename": "github",
-      "path": "github.md"
     },
     {
       "basename": "NAT",
@@ -187,18 +199,6 @@
     {
       "basename": "Standard Streams",
       "path": "Linux/Bash/Standard Streams.md"
-    },
-    {
-      "basename": "Loops",
-      "path": "Linux/Bash/Loops.md"
-    },
-    {
-      "basename": "If statement",
-      "path": "Linux/Bash/If statement.md"
-    },
-    {
-      "basename": "First scirpt",
-      "path": "Linux/Bash/First scirpt.md"
     }
   ],
   "omittedPaths": [],

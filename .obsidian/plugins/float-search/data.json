@@ -4,8 +4,8 @@
     "explainSearch": false,
     "extraContext": false,
     "matchingCase": false,
-    "query": "path:\"Networking/CCNA_preparations/\" acl",
-    "sortOrder": "alphabetical"
+    "query": "path:\"Project",
+    "sortOrder": "byRelevance"
   },
   "showFilePath": false,
   "showInstructions": true,

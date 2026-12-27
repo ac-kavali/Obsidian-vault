@@ -36,8 +36,8 @@
                 "file": "Excalidraw/callmemaybe.md"
               },
               "pinned": true,
-              "icon": "excalidraw-icon",
-              "title": "callmemaybe"
+              "icon": "lucide-ghost",
+              "title": "excalidraw"
             }
           },
           {
@@ -50,8 +50,8 @@
                 "file": "Excalidraw/vision.md"
               },
               "pinned": true,
-              "icon": "excalidraw-icon",
-              "title": "vision"
+              "icon": "lucide-ghost",
+              "title": "excalidraw"
             }
           },
           {
@@ -86,9 +86,26 @@
               "icon": "lucide-file",
               "title": "RAG"
             }
+          },
+          {
+            "id": "502d124947c4e511",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Python/Argparse.md",
+                "mode": "preview",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Argparse"
+            }
           }
         ],
-        "currentTab": 4
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -149,8 +166,8 @@
             "state": {
               "type": "recent-files",
               "state": {},
-              "icon": "clock",
-              "title": "Recent Files"
+              "icon": "lucide-ghost",
+              "title": "recent-files"
             }
           }
         ]
@@ -281,20 +298,24 @@
       "float-search:Search obsidian in modal view": false
     }
   },
-  "active": "4aa2a667c507e2a6",
+  "active": "0bd481dfe3d12a57",
   "lastOpenFiles": [
     "Excalidraw/RAG.md",
+    "Python/Argparse.md",
+    "Python/Discover python.md",
     "RAG.md",
+    "RAG ressources.md",
+    "Books Stations.md",
+    "github.md",
+    "Project/Projects.md",
+    "Excalidraw/callmemaybe.md",
     "Media/model.png",
     "Media/Pasted Image 20261226090942_754.png",
     "Media/Pasted Image 20261226033731_007.png",
     "Media/Pasted Image 20261226033702_261.png",
     "Excalidraw/vision.md",
-    "Books Stations.md",
-    "Excalidraw/callmemaybe.md",
     "Concepts/Computing.md",
     "Excalidraw/Untitled.md",
-    "RAG ressources.md",
     "Excalidraw/ARP.md",
     "Excalidraw/Bitwize.excalidraw",
     "Excalidraw/Http.md",
@@ -311,9 +332,6 @@
     "Web/Burpsuite/Get_started.md",
     "Web/HTTP.md",
     "Web/Introduction.md",
-    "github.md",
-    "Networking/CCNA_preparations/NAT.md",
-    "Web/SQL/DB-CRUD.md",
     "Media/51z24BHjLuL.jpg",
     "Media/copynewiosimage.jpeg",
     "Media/Pasted image 20261219090938.png",

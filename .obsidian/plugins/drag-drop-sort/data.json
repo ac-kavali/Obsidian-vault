@@ -298,6 +298,18 @@
       "Top Commands.md",
       "bash instructions.md",
       "file & operators.md"
+    ],
+    "Project": [
+      "Projects.md",
+      "Dining Philosophoers.md",
+      "Fly-In.md",
+      "GNL.md",
+      "Libft.md",
+      "MaZe.md",
+      "Printf.md",
+      "Rock-Paper-Scissors.md",
+      "know each one.md",
+      "rcp_document.md"
     ]
   }
 }
