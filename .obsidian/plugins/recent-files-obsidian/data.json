@@ -2,6 +2,10 @@
   "recentFiles": [
     {
       "basename": "RAG",
+      "path": "RAG.md"
+    },
+    {
+      "basename": "RAG",
       "path": "Excalidraw/RAG.md"
     },
     {
@@ -11,10 +15,6 @@
     {
       "basename": "Discover python",
       "path": "Python/Discover python.md"
-    },
-    {
-      "basename": "RAG",
-      "path": "RAG.md"
     },
     {
       "basename": "RAG ressources",

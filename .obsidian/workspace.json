@@ -57,14 +57,17 @@
           {
             "id": "0bd481dfe3d12a57",
             "type": "leaf",
-            "pinned": true,
             "state": {
-              "type": "excalidraw",
+              "type": "markdown",
               "state": {
-                "file": "Excalidraw/RAG.md"
+                "file": "RAG.md",
+                "mode": "preview",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
-              "pinned": true,
-              "icon": "excalidraw-icon",
+              "icon": "lucide-file",
               "title": "RAG"
             }
           },
